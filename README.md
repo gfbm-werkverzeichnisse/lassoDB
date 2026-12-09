@@ -6,7 +6,7 @@ Daten liegen aber als JSON-LD vor, damit eine Website sie direkt lesen kann. Sie
 entstand aus dem Lasso-Werkverzeichnis (Branch `lasso`).
 
 **Stand:** Prototyp. Die Website samt Verwaltung liegt in
-[gfbm-werkverzeichnisse-frontend](https://github.com/nikilachniki/gfbm-werkverzeichnisse-frontend) und wird für jedes Verzeichnis aus
+[gfbm-werkverzeichnisse-frontend](https://github.com/gfbm-werkverzeichnisse/gfbm-werkverzeichnisse-frontend) und wird für jedes Verzeichnis aus
 demselben Code gebaut.
 
 ## Aufbau
